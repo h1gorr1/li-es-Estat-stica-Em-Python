@@ -1,0 +1,2 @@
+# lições Estatística Em Python
+
